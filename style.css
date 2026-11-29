@@ -83,6 +83,7 @@ button:hover {
 .skills {
     display: flex;
     gap: 15px;
+    flex-wrap: wrap;
 }
 
 .skill-card {
@@ -91,5 +92,6 @@ button:hover {
     border-radius: 8px;
     border: 1px solid #ccc;
     flex: 1;
+    min-width: 150px;
     text-align: center;
 }
